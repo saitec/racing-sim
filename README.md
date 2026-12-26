@@ -324,3 +324,5 @@ The game's clock only ticks when the recorder says so. So every clip plays smoot
 ```
 
 Ideas, bugs, weird requests? [Open an issue](https://github.com/saitec/racing-sim/issues). Or just [say hi](https://x.com/5aitec).
+
+**Guides:** [How to change something](CONTRIBUTING.md) · [notes for agents](AGENTS.md) · [whose work we use](THIRD-PARTY.md)
