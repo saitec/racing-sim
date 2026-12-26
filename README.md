@@ -8,7 +8,7 @@
 
 ### [▶ drive it now](https://saitec.github.io/racing-sim/)
 
-`saitec.github.io/racing-sim`
+**Hosted version:** https://saitec.github.io/racing-sim/
 
 </div>
 
